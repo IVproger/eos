@@ -10,7 +10,5 @@ __pycache__/
 dist/
 .claude/settings.local.json
 
-# Existing working documents pending publication approval.
-/PRODUCT.md
+# Private working materials.
 /docs/
-/specs/

@@ -1,30 +1,171 @@
-# EOS
+![EOS — Find clarity. Reclaim your focus.](assets/dawn.svg)
 
-EOS is a personal web application designed to help people regain focus, reflect on competing priorities, and choose a manageable next step.
+<h1 align="center">EOS · A quieter way to move forward</h1>
 
-## Product vision
+<p align="center">
+  <strong>Personal reflection · Intentional action · Private by design</strong><br>
+  Planning stage · Local-first MVP · Russian-first experience
+</p>
 
-EOS connects guided reflection with practical decisions, preserving personal context across sessions so users can return to what matters without starting from scratch.
+<p align="center">
+  <a href="#the-experience">Experience</a> ·
+  <a href="#personal-intelligence">Personal intelligence</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#roadmap">Roadmap</a> ·
+  <a href="#documentation">Documentation</a>
+</p>
 
-The planned MVP brings together:
+## Vision
 
-- Short guided grounding and focus exercises.
-- Voice and text reflection.
-- An editable visual map of priorities.
-- A suggested next step that the user can accept or revise.
-- Personal context that can be reviewed, corrected, and deleted.
+Named after the Greek goddess of dawn, EOS is a personal web application designed for moments when everything feels important at once. It gives you somewhere to pause, put your thoughts into words, and decide what deserves your attention.
 
-## Planned technology stack
+The goal is not to help you do more. It is to help you make a decision you understand and own — whether that means taking a small step or protecting an evening for yourself.
 
-- **Frontend:** React and TypeScript.
-- **Backend:** Python and FastAPI.
-- **Storage:** PostgreSQL.
-- **Inference:** self-hosted speech recognition and language model.
+### The problem
 
-## Development status
+People with demanding careers and responsibilities outside work often face three related challenges:
 
-EOS is in the planning stage. The first milestone is a local, single-user MVP covering one complete session and a return visit. Implementation and setup instructions will be added as development progresses.
+| Situation | What EOS is designed to offer |
+|---|---|
+| Work continues beyond the planned end of the day. | Capture a commitment and decide what genuinely cannot wait. |
+| Work is over, but the mind is still there. | Make space for an unresolved thought without keeping it in working memory. |
+| There is time for a personal goal, but little energy to start. | Find one manageable action, or make a deliberate choice to rest. |
 
-The initial application is intended to run locally; this public repository is not a public deployment of the application.
+EOS bridges reflection and planning through shared personal context, instead of asking users to maintain a separate diary and task manager.
+
+## The experience
+
+A session consists of five planned screens. Users can skip a practice or stop whenever they have received enough value.
+
+```mermaid
+flowchart LR
+    A["01 · Check in"] --> B["02 · Regain focus"] --> C["03 · Reflect"] --> D["04 · Explore priorities"] --> E["05 · Choose a step"]
+    A -. Skip practice .-> C
+    E -. Return visit .-> A
+    classDef dawn fill:#302b48,color:#fff5ee,stroke:#b8a4d3,stroke-width:2px;
+    class A,B,C,D,E dawn;
+```
+
+| Screen | Planned interaction |
+|---|---|
+| **01 · Check in** | Describe the current state or choose a simple visual option. |
+| **02 · Regain focus** | Follow an optional, prepared grounding or focus exercise. |
+| **03 · Reflect** | Speak or write freely; clarify the situation when needed. |
+| **04 · Explore priorities** | Review and edit a visual overview of life areas and commitments. |
+| **05 · Choose a step** | Consider one suggested action, revise it, accept it, or stop. |
+
+For example, an unfinished document can keep someone mentally at work during dinner. EOS might ask what would happen if the revision waited until tomorrow. If the concern is forgetting, recording one note may be enough. If the deadline is real, the user can choose when to return to it.
+
+### Planned core capabilities
+
+- **Guided practices:** a small, manually prepared library of exercises, with optional feedback.
+- **Voice and text:** speech transcription, editable input and focused clarifying questions.
+- **Visual priorities:** a Wheel of Life and priority list populated from structured, editable context.
+- **Action recommendations:** one manageable suggestion supported by a selected coaching method and the user's own account.
+- **Continuity:** recall the previous stopping point, then ask what matters today before resurfacing earlier goals.
+
+## Personal intelligence
+
+EOS is designed to remember the reasons behind a decision, not just the decision itself. The user remains the authority on what their reflection means.
+
+```mermaid
+flowchart TD
+    A["Voice or text reflection"] --> B["Validated structured context"]
+    B --> C["Personal memory: current state + history"]
+    C --> D["Relevant context on a return visit"]
+    D --> E["User reviews, corrects or updates"]
+    E --> C
+    classDef dawn fill:#302b48,color:#fff5ee,stroke:#b8a4d3,stroke-width:2px;
+    class A,B,C,D,E dawn;
+```
+
+The target memory model preserves original text, structured personal knowledge and its evolution over time. Corrections and deletions must propagate to derived records and retrieval. A suggested action is not a user decision until accepted.
+
+See [Personal memory](specs/components/personal-memory.md) and [Retrieval](specs/components/retrieval.md).
+
+## Architecture
+
+The MVP is a responsive web application with a modular backend, local inference and a persistent personal record. The following diagram shows intended responsibilities, not deployed services or a mandatory microservice topology.
+
+```mermaid
+flowchart TB
+    UI["Responsive web app · React"] --> API["Application core · FastAPI"]
+    API --> FLOW["Session flow and validation"]
+    FLOW --> RET["Context retrieval"]
+    RET --> KB["Prepared practice and coaching library"]
+    RET <--> DB["Personal memory · PostgreSQL"]
+    FLOW <--> AI["Self-hosted inference"]
+    AI --> STT["Speech recognition"]
+    AI --> LLM["Language model"]
+    classDef dawn fill:#302b48,color:#fff5ee,stroke:#b8a4d3,stroke-width:2px;
+    class UI,API,FLOW,RET,KB,DB,AI,STT,LLM dawn;
+```
+
+The application controls navigation, selects available methods, assembles context and validates model output. Models produce structured proposals rather than controlling the UI or writing directly to storage. Future research engines and expert portals are outside the initial implementation.
+
+See the [overall architecture](specs/architecture.md) and [component guide](specs/components/README.md).
+
+## Privacy by design
+
+These are **design requirements**, not yet verified implementations:
+
+- All inference involving personal data is self-hosted; no external AI API processes it.
+- Audio is transient and deleted after successful transcription.
+- Personal records belong to one persistent local identity in the MVP.
+- The user can review, correct and delete personal information.
+- The unauthenticated demo is local-only. Hosted multi-user access needs authentication and isolation.
+
+The public repository contains project documentation, not private user sessions. See [Privacy and identity](specs/components/privacy-identity.md).
+
+## Technology stack
+
+| Layer | Proposed tools | Purpose |
+|---|---|---|
+| Frontend | React · TypeScript · Vite | Responsive, predefined screens |
+| Visual experience | CSS/SVG · Recharts | Exercises and priority views |
+| Backend | Python · FastAPI · Pydantic | Session orchestration and validated contracts |
+| Persistence | PostgreSQL · SQLAlchemy · Alembic | Personal context and history |
+| Local language models | Ollama, llama.cpp or vLLM | Structured interpretation and suggestions |
+| Speech recognition | Whisper family | Local transcription |
+| Retrieval | Deterministic retrieval; pgvector if needed | Relevant personal and method context |
+
+These are proposed technologies; exact inference runtimes, models and hardware requirements remain open. See the [technology stack](specs/stack.md).
+
+## Roadmap
+
+| Stage | Focus | Status |
+|---|---|---|
+| 01 · MVP | One local user, five screens, reflection and return visit | Planned |
+| 02 · Growing MVP | Authenticated users, expanded knowledge and personalization | Future |
+| 03 · Mature product | Expert knowledge, richer personal intelligence and scalable infrastructure | Future |
+
+The initial milestone should validate whether a session helps users find clarity, whether a suggested step feels manageable, and whether returning takes less effort because context survives.
+
+See the [detailed capability roadmap](specs/roadmap.md).
+
+## Documentation
+
+| Document | What it covers |
+|---|---|
+| [Product description](PRODUCT.md) | Vision, audience, user problems and MVP |
+| [Architecture](specs/architecture.md) | Logical system design |
+| [Technology stack](specs/stack.md) | Technology candidates and open choices |
+| [Roadmap](specs/roadmap.md) | Scope and development stages |
+| [Decision index](specs/decisions.md) | Agreed design decisions and rationale |
+| [Component guide](specs/components/README.md) | Navigation across system boundaries |
+| [Personal memory](specs/components/personal-memory.md) | Recall, history and structured knowledge |
+| [Retrieval](specs/components/retrieval.md) | Context assembly and source selection |
+| [Practice library](specs/components/practice-library.md) | Prepared methods and publication boundaries |
+| [Local inference](specs/components/local-inference.md) | Speech, language and model processing |
+| [Web flow](specs/components/web-flow.md) | Screen responsibilities and session transitions |
+| [Privacy and identity](specs/components/privacy-identity.md) | Data lifecycle and local access |
+
+## Project status
+
+EOS is in the planning stage. Application code, setup instructions and an executable demo will be added as development progresses. The initial experience will be in Russian; the technical documentation is in English.
 
 EOS is a reflection and personal organization tool, not a substitute for professional mental health care.
+
+---
+
+<p align="center"><em>Make space for what matters.</em></p>

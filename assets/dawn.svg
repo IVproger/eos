@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">EOS — Find clarity. Reclaim your focus.</title>
+  <desc id="desc">A warm sun rises above layered lavender mountains under an indigo sky.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#191931"/><stop offset=".55" stop-color="#44395E"/><stop offset="1" stop-color="#B57986"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#FBD0A8" stop-opacity=".65"/><stop offset="1" stop-color="#FBD0A8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFF1CF"/><stop offset="1" stop-color="#E9A3A0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1280" height="420" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="420" fill="url(#sky)"/>
+    <circle cx="980" cy="218" r="273" fill="url(#glow)"/>
+    <g fill="none" stroke="#F5D7CC" opacity=".24">
+      <circle cx="980" cy="218" r="150"/><circle cx="980" cy="218" r="180"/><circle cx="980" cy="218" r="210"/>
+    </g>
+    <circle cx="980" cy="218" r="112" fill="url(#sun)"/>
+    <g fill="#FBE6D6"><circle cx="768" cy="83" r="2"/><circle cx="1157" cy="65" r="2.5"/><circle cx="1210" cy="144" r="1.5"/></g>
+    <path d="M0 358 Q236 316 420 359 T760 326 Q921 246 1049 301 T1280 275 V420 H0Z" fill="#706080"/>
+    <path d="M0 374 Q240 345 460 392 T850 345 Q1000 298 1120 347 T1280 321 V420 H0Z" fill="#49415F"/>
+    <path d="M0 400 Q250 368 515 410 T963 390 Q1130 344 1280 381 V420 H0Z" fill="#25243F"/>
+    <g font-family="Arial, Helvetica, sans-serif" fill="#FAF4F0">
+      <text x="86" y="83" font-size="14" letter-spacing="5" fill="#E6C2C6">A NEW BEGINNING</text>
+      <text x="80" y="194" font-size="118" font-weight="300" letter-spacing="13">EOS</text>
+      <text x="86" y="254" font-size="30">Find clarity. Reclaim your focus.</text>
+      <text x="86" y="294" font-size="17" fill="#E8D6E4">A quieter way to move forward.</text>
+    </g>
+  </g>
+</svg>
