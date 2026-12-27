@@ -11,5 +11,9 @@ dist/
 .claude/settings.local.json
 .playwright-mcp
 
-# Private working materials.
-/docs/
+# Local source materials and working records
+/docs/Lean Canvas.xlsx
+/docs/lectures/
+/.planning/
+/private/
+~$*

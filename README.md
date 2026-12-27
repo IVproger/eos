@@ -1,4 +1,4 @@
-![EOS — Find clarity. Reclaim your focus.](assets/dawn.svg)
+![EOS — Find clarity. Reclaim your focus.](design/assets/dawn.svg)
 
 <h1 align="center">EOS · A quieter way to move forward</h1>
 
@@ -14,6 +14,21 @@
   <a href="#roadmap">Roadmap</a> ·
   <a href="#documentation">Documentation</a>
 </p>
+
+## Explore EOS
+
+Start with the [one-page vision](product/vision.md) or [open the MVP walkthrough](docs/README.md). The application is in design. The slides show the planned experience.
+
+| Area | What to open |
+| --- | --- |
+| [Prototype](prototype/README.md) | Current availability and walkthrough instructions |
+| [Validation](validation/README.md) | Evidence, open questions and planned checks |
+| [Specification](spec/README.md) | Architecture, decisions and component contracts |
+| [Design](design/README.md) | Interaction research, visual references and accessibility |
+| [Product](product/README.md) | Audience, strategy, Lean Canvas and jobs to be done |
+| [Research](research/README.md) | Three interview cases, segmentation and competitor analysis |
+| [Documents](docs/README.md) | Presentations, pitch, illustrations and research instruments |
+| [Archive](archive/README.md) | Earlier assumptions and revisions |
 
 ## Vision
 
@@ -81,7 +96,7 @@ flowchart TD
 
 The target memory model preserves original text, structured personal knowledge and its evolution over time. Corrections and deletions must propagate to derived records and retrieval. A suggested action is not a user decision until accepted.
 
-See [Personal memory](specs/components/personal-memory.md) and [Retrieval](specs/components/retrieval.md).
+See [Personal memory](spec/components/personal-memory.md) and [Retrieval](spec/components/retrieval.md).
 
 ## Architecture
 
@@ -103,7 +118,7 @@ flowchart TB
 
 The application controls navigation, selects available methods, assembles context and validates model output. Models produce structured proposals rather than controlling the UI or writing directly to storage. Future research engines and expert portals are outside the initial implementation.
 
-See the [overall architecture](specs/architecture.md) and [component guide](specs/components/README.md).
+See the [overall architecture](spec/architecture.md) and [component guide](spec/components/README.md).
 
 ## Privacy by design
 
@@ -115,7 +130,7 @@ These are **design requirements**, not yet verified implementations:
 - The user can review, correct and delete personal information.
 - The unauthenticated demo is local-only. Hosted multi-user access needs authentication and isolation.
 
-The public repository contains project documentation, not private user sessions. See [Privacy and identity](specs/components/privacy-identity.md).
+The public repository contains project documentation, not private user sessions. See [Privacy and identity](spec/components/privacy-identity.md).
 
 ## Technology stack
 
@@ -129,7 +144,7 @@ The public repository contains project documentation, not private user sessions.
 | Speech recognition | Whisper family | Local transcription |
 | Retrieval | Deterministic retrieval; pgvector if needed | Relevant personal and method context |
 
-These are proposed technologies; exact inference runtimes, models and hardware requirements remain open. See the [technology stack](specs/stack.md).
+These are proposed technologies; exact inference runtimes, models and hardware requirements remain open. See the [technology stack](spec/stack.md).
 
 ## Roadmap
 
@@ -141,24 +156,24 @@ These are proposed technologies; exact inference runtimes, models and hardware r
 
 The initial milestone should validate whether a session helps users find clarity, whether a suggested step feels manageable, and whether returning takes less effort because context survives.
 
-See the [detailed capability roadmap](specs/roadmap.md).
+See the [detailed capability roadmap](spec/roadmap.md).
 
 ## Documentation
 
 | Document | What it covers |
 |---|---|
-| [Product description](PRODUCT.md) | Vision, audience, user problems and MVP |
-| [Architecture](specs/architecture.md) | Logical system design |
-| [Technology stack](specs/stack.md) | Technology candidates and open choices |
-| [Roadmap](specs/roadmap.md) | Scope and development stages |
-| [Decision index](specs/decisions.md) | Agreed design decisions and rationale |
-| [Component guide](specs/components/README.md) | Navigation across system boundaries |
-| [Personal memory](specs/components/personal-memory.md) | Recall, history and structured knowledge |
-| [Retrieval](specs/components/retrieval.md) | Context assembly and source selection |
-| [Practice library](specs/components/practice-library.md) | Prepared methods and publication boundaries |
-| [Local inference](specs/components/local-inference.md) | Speech, language and model processing |
-| [Web flow](specs/components/web-flow.md) | Screen responsibilities and session transitions |
-| [Privacy and identity](specs/components/privacy-identity.md) | Data lifecycle and local access |
+| [Product description](product/README.md) | Vision, audience, user problems and MVP |
+| [Architecture](spec/architecture.md) | Logical system design |
+| [Technology stack](spec/stack.md) | Technology candidates and open choices |
+| [Roadmap](spec/roadmap.md) | Scope and development stages |
+| [Decision index](spec/decisions.md) | Agreed design decisions and rationale |
+| [Component guide](spec/components/README.md) | Navigation across system boundaries |
+| [Personal memory](spec/components/personal-memory.md) | Recall, history and structured knowledge |
+| [Retrieval](spec/components/retrieval.md) | Context assembly and source selection |
+| [Practice library](spec/components/practice-library.md) | Prepared methods and publication boundaries |
+| [Local inference](spec/components/local-inference.md) | Speech, language and model processing |
+| [Web flow](spec/components/web-flow.md) | Screen responsibilities and session transitions |
+| [Privacy and identity](spec/components/privacy-identity.md) | Data lifecycle and local access |
 
 ## Project status
 
