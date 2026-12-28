@@ -1,6 +1,6 @@
 # EOS — Data lifecycle and local identity
 
-[Product entry point](../../product/README.md) · [Decision index](../decisions.md)
+[Product entry point](../../../product/README.md) · [Decision index](../decisions.md)
 
 ## Component boundary
 

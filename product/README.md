@@ -1,6 +1,6 @@
 # EOS — Product Description
 
-[One-page vision](vision.md) · [Strategy and metrics](strategy.md) · [Lean Canvas](lean-canvas.xlsx) · [JTBD](jtbd.md) · [Alternatives](alternatives.md)
+[One-page vision](strategy/vision.md) · [Strategy and metrics](strategy/strategy.md) · [Lean Canvas](strategy/lean-canvas.xlsx) · [JTBD](strategy/jtbd.md) · [Alternatives](strategy/alternatives.md)
 
 ## Product overview
 
@@ -54,9 +54,9 @@ Reflection and meditation apps offer familiar ways to pause and process an exper
 
 ## Architecture and proposed technology stack
 
-**Start here:** this product description defines the user experience. Read the [overall architecture](../spec/architecture.md) for system boundaries, then the [technology stack](../spec/stack.md) for implementation choices and candidates. The architecture is a target, not a deployment checklist for the demo.
+**Start here:** this product description defines the user experience. Read the [overall architecture](../application/spec/architecture.md) for system boundaries, then the [technology stack](../application/spec/stack.md) for implementation choices and candidates. The architecture is a target, not a deployment checklist for the demo.
 
-**Next level:** use the [component guide](../spec/components/README.md) for responsibilities and interactions, the [decision index](../spec/decisions.md) for rationale, and the [roadmap](../spec/roadmap.md) for delivery stages. Archived discussions are historical evidence, not implementation instructions.
+**Next level:** use the [component guide](../application/spec/components/README.md) for responsibilities and interactions, the [decision index](../application/spec/decisions.md) for rationale, and the [roadmap](../application/spec/roadmap.md) for delivery stages. Archived discussions are historical evidence, not implementation instructions.
 
 ### MVP component responsibilities
 

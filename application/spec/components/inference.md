@@ -1,6 +1,6 @@
 # EOS — Inference and language support
 
-[Product entry point](../../product/README.md) · [Decision index](../decisions.md)
+[Product entry point](../../../product/README.md) · [Decision index](../decisions.md)
 
 ## Component boundary
 

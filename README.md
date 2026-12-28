@@ -1,4 +1,4 @@
-![EOS — Find clarity. Reclaim your focus.](design/assets/dawn.svg)
+![EOS — Find clarity. Reclaim your focus.](product/design/assets/dawn.svg)
 
 <h1 align="center">EOS · A quieter way to move forward</h1>
 
@@ -17,18 +17,29 @@
 
 ## Explore EOS
 
-Start with the [one-page vision](product/vision.md) or [open the MVP walkthrough](docs/README.md). The first screen [runs locally](prototype/README.md). The slides show the rest of the planned experience.
+Start with the [one-page vision](product/strategy/vision.md) or [open the MVP walkthrough](product/docs/README.md). The first screen [runs locally](product/prototype/README.md). The slides show the rest of the planned experience.
+
+```text
+eos/
+├── product/           what we build and why
+│   ├── strategy/      vision, strategy, jobs to be done, alternatives, Lean Canvas
+│   ├── research/      interviews, segmentation, competitors
+│   ├── design/        interaction research, visual references
+│   ├── prototype/     first screen, runs locally
+│   └── docs/          presentations, lectures, research instruments
+└── application/       how we build it
+    └── spec/          architecture, contracts, plan, components
+```
 
 | Area | What to open |
 | --- | --- |
-| [Prototype](prototype/README.md) | First screen, launch command and expected result |
-| [Validation](validation/README.md) | Evidence, open questions and planned checks |
-| [Specification](spec/README.md) | Architecture, decisions and component contracts |
-| [Design](design/README.md) | Interaction research, visual references and accessibility |
-| [Product](product/README.md) | Audience, strategy, Lean Canvas and jobs to be done |
-| [Research](research/README.md) | Three interview cases, segmentation and competitor analysis |
-| [Documents](docs/README.md) | Presentations, pitch, illustrations and research instruments |
-| [Archive](archive/README.md) | Earlier assumptions and revisions |
+| [Product](product/README.md) | Audience, problems, solution and MVP |
+| [Strategy](product/strategy/) | Vision, positioning, metrics, Lean Canvas and jobs to be done |
+| [Research](product/research/README.md) | Three interview cases, segmentation and competitor analysis |
+| [Design](product/design/README.md) | Interaction research, visual references and accessibility |
+| [Prototype](product/prototype/README.md) | First screen, launch command and expected result |
+| [Documents](product/docs/README.md) | Presentations, pitch, illustrations and research instruments |
+| [Specification](application/spec/README.md) | Architecture, plan, decisions and component contracts |
 
 ## Vision
 
@@ -96,7 +107,7 @@ flowchart TD
 
 The target memory model preserves original text, structured personal knowledge and its evolution over time. Corrections and deletions must propagate to derived records and retrieval. A suggested action is not a user decision until accepted.
 
-See [Personal memory](spec/components/personal-memory.md) and [Retrieval](spec/components/retrieval.md).
+See [Personal memory](application/spec/components/personal-memory.md) and [Retrieval](application/spec/components/retrieval.md).
 
 ## Architecture
 
@@ -118,7 +129,7 @@ flowchart TB
 
 The application controls navigation, selects available methods, assembles context and validates model output. Models produce structured proposals rather than controlling the UI or writing directly to storage. Future research engines and expert portals are outside the initial implementation.
 
-See the [overall architecture](spec/architecture.md) and [component guide](spec/components/README.md).
+See the [overall architecture](application/spec/architecture.md) and [component guide](application/spec/components/README.md).
 
 ## Privacy by design
 
@@ -131,7 +142,7 @@ These are **design requirements**, not yet verified implementations:
 - The user can review, correct and delete personal information.
 - The unauthenticated demo is local-only. Hosted multi-user access needs authentication and isolation.
 
-The public repository contains project documentation, not private user sessions. See [Privacy and identity](spec/components/privacy-identity.md).
+The public repository contains project documentation, not private user sessions. See [Privacy and identity](application/spec/components/privacy-identity.md).
 
 ## Technology stack
 
@@ -145,7 +156,7 @@ The public repository contains project documentation, not private user sessions.
 | Speech recognition | Provider API, model to be chosen | Transcription |
 | Retrieval | Deterministic retrieval; pgvector if needed | Relevant personal and method context |
 
-These are proposed technologies; the provider and exact models remain open. See the [technology stack](spec/stack.md).
+These are proposed technologies; the provider and exact models remain open. See the [technology stack](application/spec/stack.md).
 
 ## Roadmap
 
@@ -157,30 +168,30 @@ These are proposed technologies; the provider and exact models remain open. See 
 
 The initial milestone should validate whether a session helps users find clarity, whether a suggested step feels manageable, and whether returning takes less effort because context survives.
 
-See the [detailed capability roadmap](spec/roadmap.md).
+See the [detailed capability roadmap](application/spec/roadmap.md).
 
 ## Documentation
 
 | Document | What it covers |
 |---|---|
 | [Product description](product/README.md) | Vision, audience, user problems and MVP |
-| [Architecture](spec/architecture.md) | Logical system design |
-| [Technology stack](spec/stack.md) | Technology candidates and open choices |
-| [Roadmap](spec/roadmap.md) | Scope and development stages |
-| [MVP plan](spec/plan.md) | Scenario, key dependency and first steps (in Russian) |
-| [Contracts](spec/contracts.md) | Data, model output, errors and safety |
-| [Decision index](spec/decisions.md) | Agreed design decisions and rationale |
-| [Component guide](spec/components/README.md) | Navigation across system boundaries |
-| [Personal memory](spec/components/personal-memory.md) | Recall, history and structured knowledge |
-| [Retrieval](spec/components/retrieval.md) | Context assembly and source selection |
-| [Practice library](spec/components/practice-library.md) | Prepared methods and publication boundaries |
-| [Inference](spec/components/inference.md) | Speech, language and model processing |
-| [Web flow](spec/components/web-flow.md) | Screen responsibilities and session transitions |
-| [Privacy and identity](spec/components/privacy-identity.md) | Data lifecycle and local access |
+| [Architecture](application/spec/architecture.md) | Logical system design |
+| [Technology stack](application/spec/stack.md) | Technology candidates and open choices |
+| [Roadmap](application/spec/roadmap.md) | Scope and development stages |
+| [MVP plan](application/spec/plan.md) | Scenario, key dependency and first steps (in Russian) |
+| [Contracts](application/spec/contracts.md) | Data, model output, errors and safety |
+| [Decision index](application/spec/decisions.md) | Agreed design decisions and rationale |
+| [Component guide](application/spec/components/README.md) | Navigation across system boundaries |
+| [Personal memory](application/spec/components/personal-memory.md) | Recall, history and structured knowledge |
+| [Retrieval](application/spec/components/retrieval.md) | Context assembly and source selection |
+| [Practice library](application/spec/components/practice-library.md) | Prepared methods and publication boundaries |
+| [Inference](application/spec/components/inference.md) | Speech, language and model processing |
+| [Web flow](application/spec/components/web-flow.md) | Screen responsibilities and session transitions |
+| [Privacy and identity](application/spec/components/privacy-identity.md) | Data lifecycle and local access |
 
 ## Project status
 
-EOS is in the planning stage. The repository contains a [runnable first screen](prototype/README.md) without a model or saved data. The initial experience will be in Russian; the technical documentation is in English.
+EOS is in the planning stage. The repository contains a [runnable first screen](product/prototype/README.md) without a model or saved data. The initial experience will be in Russian; the technical documentation is in English.
 
 EOS is a reflection and personal organization tool, not a substitute for professional mental health care.
 

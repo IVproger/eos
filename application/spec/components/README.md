@@ -1,6 +1,6 @@
 # EOS — Component specifications
 
-Read the [product](../../product/README.md), [architecture](../architecture.md) and [stack](../stack.md) first. Use the table to follow a responsibility across component boundaries. For decision rationale, use the [decision index](../decisions.md); the [roadmap](../roadmap.md) defines delivery stages.
+Read the [product](../../../product/README.md), [architecture](../architecture.md) and [stack](../stack.md) first. Use the table to follow a responsibility across component boundaries. For decision rationale, use the [decision index](../decisions.md); the [roadmap](../roadmap.md) defines delivery stages.
 
 | If the question is about… | Start here | Related boundary |
 |---|---|---|

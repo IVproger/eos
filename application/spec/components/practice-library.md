@@ -1,6 +1,6 @@
 # EOS — Practice definitions, research and publication
 
-[Product entry point](../../product/README.md) · [Decision index](../decisions.md)
+[Product entry point](../../../product/README.md) · [Decision index](../decisions.md)
 
 ## Component boundary
 

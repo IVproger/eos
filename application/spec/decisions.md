@@ -1,6 +1,6 @@
 # EOS — Decision index
 
-Start at [product/README.md](../product/README.md) for product intent. The topic specifications below own the agreed decisions; the historical Russian transcript (not included in this repository) preserves the proposals, alternatives, examples and corrections that led to them. The [roadmap](roadmap.md) owns phase boundaries; the [stack](stack.md) lists candidates, not benchmarks.
+Start at [product/README.md](../../product/README.md) for product intent. The topic specifications below own the agreed decisions; the historical Russian transcript (not included in this repository) preserves the proposals, alternatives, examples and corrections that led to them. The [roadmap](roadmap.md) owns phase boundaries; the [stack](stack.md) lists candidates, not benchmarks.
 
 | ID | Question and agreed decision | Archive (historical only) |
 |---|---|---|
