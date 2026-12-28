@@ -12,8 +12,6 @@ dist/
 .playwright-mcp
 
 # Local source materials and working records
-/docs/Lean Canvas.xlsx
-/docs/lectures/
 /.planning/
 /private/
 ~$*
