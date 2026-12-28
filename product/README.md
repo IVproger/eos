@@ -66,7 +66,7 @@ EOS is designed as a **responsive web application** for phones and computers. A 
 |---|---|---|
 | Web interface | Presents the visual check-in and guided practices, accepts speech or text, and displays the editable map and suggested step. | React and TypeScript |
 | Application backend | Manages sessions, retrieves prepared exercises and coaching methods, and coordinates updates to the user’s record. | Python and FastAPI |
-| Speech and language processing | Transcribes speech. A language model applies the selected method to the user’s account and returns structured data for the map, clarifying questions, and suggested step. | Self-hosted speech recognition and LLM behind an internal API; validated JSON output |
+| Speech and language processing | Transcribes speech. A language model applies the selected method to the user’s account and returns structured data for the map, clarifying questions, and suggested step. | Speech recognition and LLM from an external provider, called by the backend; validated JSON output |
 | Personal memory | Stores user-specific reflections, priorities, decisions, and their relationships across visits. Supports review, correction, and deletion. | PostgreSQL with records scoped to one persistent local identity; no user login in the demo |
 
 The practice library uses exercises prepared in advance from published professional guidance and research. The language model helps select and apply that material. The user remains the authority on what a reflection means and whether a suggested priority fits.

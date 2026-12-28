@@ -9,7 +9,7 @@
 | [Pitch](presentation/PITCH.md) · [Extended script](presentation/PITCH.docx) | Rehearse the talk |
 | [Outline](presentation/outline.md) · [Artwork and prompts](presentation/Исходники/) · [Earlier decks](presentation/history/) | Review how the presentation evolved |
 
-See [opening instructions](../prototype/README.md) for the slide demo.
+The [prototype](../prototype/README.md) contains the first screen.
 
 ## Research instruments
 

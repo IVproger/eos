@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Personal reflection · Intentional action · Private by design</strong><br>
-  Planning stage · Local-first MVP · Russian-first experience
+  Planning stage · Web MVP · Russian-first experience
 </p>
 
 <p align="center">
@@ -17,11 +17,11 @@
 
 ## Explore EOS
 
-Start with the [one-page vision](product/vision.md) or [open the MVP walkthrough](docs/README.md). The application is in design. The slides show the planned experience.
+Start with the [one-page vision](product/vision.md) or [open the MVP walkthrough](docs/README.md). The first screen [runs locally](prototype/README.md). The slides show the rest of the planned experience.
 
 | Area | What to open |
 | --- | --- |
-| [Prototype](prototype/README.md) | Current availability and walkthrough instructions |
+| [Prototype](prototype/README.md) | First screen, launch command and expected result |
 | [Validation](validation/README.md) | Evidence, open questions and planned checks |
 | [Specification](spec/README.md) | Architecture, decisions and component contracts |
 | [Design](design/README.md) | Interaction research, visual references and accessibility |
@@ -63,7 +63,7 @@ flowchart LR
 
 | Screen | Planned interaction |
 |---|---|
-| **01 · Check in** | Describe the current state or choose a simple visual option. |
+| **01 · Check in** | Show how ready you are to talk, using a short question or a simple visual. |
 | **02 · Regain focus** | Follow an optional, prepared grounding or focus exercise. |
 | **03 · Reflect** | Speak or write freely; clarify the situation when needed. |
 | **04 · Explore priorities** | Review and edit a visual overview of life areas and commitments. |
@@ -100,7 +100,7 @@ See [Personal memory](spec/components/personal-memory.md) and [Retrieval](spec/c
 
 ## Architecture
 
-The MVP is a responsive web application with a modular backend, local inference and a persistent personal record. The following diagram shows intended responsibilities, not deployed services or a mandatory microservice topology.
+The MVP is a responsive web application with a modular backend, model access through a provider API and a persistent personal record. The following diagram shows intended responsibilities, not deployed services or a mandatory microservice topology.
 
 ```mermaid
 flowchart TB
@@ -109,7 +109,7 @@ flowchart TB
     FLOW --> RET["Context retrieval"]
     RET --> KB["Prepared practice and coaching library"]
     RET <--> DB["Personal memory · PostgreSQL"]
-    FLOW <--> AI["Self-hosted inference"]
+    FLOW <--> AI["Model provider API"]
     AI --> STT["Speech recognition"]
     AI --> LLM["Language model"]
     classDef dawn fill:#302b48,color:#fff5ee,stroke:#b8a4d3,stroke-width:2px;
@@ -124,7 +124,8 @@ See the [overall architecture](spec/architecture.md) and [component guide](spec/
 
 These are **design requirements**, not yet verified implementations:
 
-- All inference involving personal data is self-hosted; no external AI API processes it.
+- Speech and text go to an external model provider through the backend. The API key stays on the server, and the user is told before the first request.
+- Until the provider terms and consent are settled, demonstrations use synthetic data only.
 - Audio is transient and deleted after successful transcription.
 - Personal records belong to one persistent local identity in the MVP.
 - The user can review, correct and delete personal information.
@@ -140,11 +141,11 @@ The public repository contains project documentation, not private user sessions.
 | Visual experience | CSS/SVG · Recharts | Exercises and priority views |
 | Backend | Python · FastAPI · Pydantic | Session orchestration and validated contracts |
 | Persistence | PostgreSQL · SQLAlchemy · Alembic | Personal context and history |
-| Local language models | Ollama, llama.cpp or vLLM | Structured interpretation and suggestions |
-| Speech recognition | Whisper family | Local transcription |
+| Language model | Provider API, model to be chosen | Structured interpretation and suggestions |
+| Speech recognition | Provider API, model to be chosen | Transcription |
 | Retrieval | Deterministic retrieval; pgvector if needed | Relevant personal and method context |
 
-These are proposed technologies; exact inference runtimes, models and hardware requirements remain open. See the [technology stack](spec/stack.md).
+These are proposed technologies; the provider and exact models remain open. See the [technology stack](spec/stack.md).
 
 ## Roadmap
 
@@ -166,18 +167,20 @@ See the [detailed capability roadmap](spec/roadmap.md).
 | [Architecture](spec/architecture.md) | Logical system design |
 | [Technology stack](spec/stack.md) | Technology candidates and open choices |
 | [Roadmap](spec/roadmap.md) | Scope and development stages |
+| [MVP plan](spec/plan.md) | Scenario, key dependency and first steps (in Russian) |
+| [Contracts](spec/contracts.md) | Data, model output, errors and safety |
 | [Decision index](spec/decisions.md) | Agreed design decisions and rationale |
 | [Component guide](spec/components/README.md) | Navigation across system boundaries |
 | [Personal memory](spec/components/personal-memory.md) | Recall, history and structured knowledge |
 | [Retrieval](spec/components/retrieval.md) | Context assembly and source selection |
 | [Practice library](spec/components/practice-library.md) | Prepared methods and publication boundaries |
-| [Local inference](spec/components/local-inference.md) | Speech, language and model processing |
+| [Inference](spec/components/inference.md) | Speech, language and model processing |
 | [Web flow](spec/components/web-flow.md) | Screen responsibilities and session transitions |
 | [Privacy and identity](spec/components/privacy-identity.md) | Data lifecycle and local access |
 
 ## Project status
 
-EOS is in the planning stage. Application code, setup instructions and an executable demo will be added as development progresses. The initial experience will be in Russian; the technical documentation is in English.
+EOS is in the planning stage. The repository contains a [runnable first screen](prototype/README.md) without a model or saved data. The initial experience will be in Russian; the technical documentation is in English.
 
 EOS is a reflection and personal organization tool, not a substitute for professional mental health care.
 

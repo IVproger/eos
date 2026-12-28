@@ -4,7 +4,7 @@
 
 ## Component boundary
 
-One stable local owner spans sessions. Scope source text, entities, links, history, feedback and search results to that owner. Audio is transient input to [speech recognition](local-inference.md), not a permanent source record. A correction or deletion must be reflected in downstream views and retrieval, not merely hidden on screen. The future research portal reads editorial material and aggregate signals, never raw personal records. Local-only access is a deployment constraint, not authentication suitable for a hosted pilot.
+One stable local owner spans sessions. Scope source text, entities, links, history, feedback and search results to that owner. Audio is transient input to [speech recognition](inference.md), not a permanent source record. A correction or deletion must be reflected in downstream views and retrieval, not merely hidden on screen. The future research portal reads editorial material and aggregate signals, never raw personal records. Local-only access is a deployment constraint, not authentication suitable for a hosted pilot.
 
 <a id="d13"></a>
 

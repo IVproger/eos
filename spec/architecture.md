@@ -36,7 +36,7 @@
            │                  │                  │
            ▼                  ▼                  ▼
 ┌─────────────────┐ ┌──────────────────┐ ┌─────────────────┐
-│ PERSONAL        │ │ LOCAL INFERENCE  │ │ PRESENTATION    │
+│ PERSONAL        │ │ MODEL PROVIDER   │ │ PRESENTATION    │
 │ INTELLIGENCE    │ │                  │ │                 │
 │                 │ │ LLM              │ │ UI Components   │
 │ Personal KB     │ │ Speech-to-Text   │ │ Flow Renderer   │
@@ -79,6 +79,6 @@
 └───────────────────────────────────────────────────────────┘
 ```
 
-The diagram represents the target logical architecture, not a mandated microservice topology or the full MVP scope. All model inference is self-hosted; no external AI APIs process personal user data. The research engines and expert portals are future functionality. The MVP uses manually prepared practices and five predefined pages with personalized content. Users may skip practices or end a session at any stage.
+The diagram represents the target logical architecture, not a mandated microservice topology or the full MVP scope. The backend calls an external model provider with a server-side API key ([decision 09](components/inference.md#d09)). The research engines and expert portals are future functionality. The MVP uses manually prepared practices and five predefined pages with personalized content. Users may skip practices or end a session at any stage.
 
 For responsibilities, interactions and decisions within each block, follow the [component guide](components/README.md). For implementation candidates, see the [stack](stack.md).

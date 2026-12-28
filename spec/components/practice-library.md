@@ -30,8 +30,27 @@ Two collections share a publication boundary: psychology supplies exercises to t
 
 ## 08 · When does a practice become available to users?
 
-**Decision — expert acceptance precedes implementation; validate the actual implementation again.** The sequence is: candidate with sources → domain expert review → team feasibility assessment → implementation → expert and technical validation of the implemented experience → publication. A professionally approved card is a candidate for development, not a published practice. If the interface cannot faithfully deliver it, leave it unpublished or revise it and review again.
+**MVP decision (28 December 2026).** Use exercises from published international guidance and adapt them without adding new techniques. Each card names its source. The expert workflow below applies from the Growing MVP.
+
+**Growing MVP decision — expert acceptance precedes implementation; validate the actual implementation again.** The sequence is: candidate with sources → domain expert review → team feasibility assessment → implementation → expert and technical validation of the implemented experience → publication. A professionally approved card is a candidate for development, not a published practice. If the interface cannot faithfully deliver it, leave it unpublished or revise it and review again.
 
 **Why not a single approval?** A sound method can be translated into a misleading exercise, while a polished interface cannot establish professional validity. Only published versions are available for selection. **Later tooling:** an expert portal can support separate psychology and coaching workspaces, source inspection, revision, rejection, approval, versioning and archival. The MVP's manual workflow does not require building that portal.
 
 **Archive (historical wording only):** proposal and alternatives · product owner response and follow-up.
+
+<a id="mvp-practices"></a>
+
+## MVP practices
+
+| | Calm breathing | Grounding |
+|---|---|---|
+| Offered when | The user chooses to calm down first | Thoughts keep pulling the user away |
+| Steps | Sit, stand or lie comfortably. Breathe in gently through the nose, counting up to 5 if comfortable. Breathe out through the mouth, counting the same way. Do not force the breath. | Notice how you feel and what you are thinking. Breathe out slowly, stretch, press your feet into the floor. Notice what you can see, hear, smell and touch. |
+| Length | The source suggests at least 5 minutes. The user can stop at any point. | No fixed length in this version |
+| Screen | A circle expands and contracts with the count | One instruction at a time |
+| If it feels worse | Slow down or stop. WHO notes that breathing too hard or too fast can cause dizziness or panic. | Stop and go to the next screen |
+| Source | [NHS, Breathing exercises for stress](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/) | [WHO, Doing What Matters in Times of Stress](https://www.who.int/publications/i/item/9789240003927), Part 1 |
+
+Sound is optional background audio. It is off until the user turns it on, has its own volume control and never carries an instruction that is missing from the screen. Tracks must have a license that allows use in the product.
+
+The WHO guide is licensed CC BY-NC-SA 3.0 IGO. Write our own instructions and do not copy its text or illustrations into a commercial product without checking the terms.

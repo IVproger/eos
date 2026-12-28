@@ -1,11 +1,49 @@
-# Prototype
+# Первый экран EOS
 
-This revision contains a slide walkthrough. Application source, an executable build and a hosted demo are not available yet.
+Стартовая страница: приветствие и оценка состояния. Человек выбирает один из трёх вариантов и видит, какой экран будет следующим. Модель, память и сами следующие экраны ещё не подключены, порядок их разработки описан в [плане](../spec/plan.md).
 
-## Open the walkthrough
+## Как запустить
 
-1. Download the [MVP deck](../docs/presentation/EOS%20—%20Рассвет%20и%20сценарий%20MVP.pptx) using GitHub’s **Download raw file** action.
-2. Open the PPTX in PowerPoint or Keynote and start the slideshow.
-3. Follow the example from overload to a decision. Compare it with the [screen flow](../spec/components/web-flow.md) and [planned checks](../validation/README.md).
+Нужны Git, Python 3 и браузер. Устанавливать библиотеки не нужно.
 
-When a runnable build is added here, document its prerequisites, configuration, start command, sample input and expected result against that revision.
+1. Скачайте репозиторий:
+
+   ```sh
+   git clone https://github.com/IVproger/eos.git
+   cd eos
+   ```
+
+2. Запустите страницу:
+
+   ```sh
+   python3 -m http.server 8000 --bind 127.0.0.1 --directory prototype
+   ```
+
+   В Windows вместо `python3` введите `py`.
+
+3. Откройте в браузере <http://localhost:8000>.
+
+Чтобы остановить страницу, нажмите `Ctrl+C` в терминале.
+
+## Как проверить
+
+| Выберите | Под вариантами появится |
+|---|---|
+| Мне тяжело, хочу выдохнуть | Дальше: Спокойное дыхание |
+| Мысли разбегаются | Дальше: Заземление |
+| Хочу поговорить | Дальше: Рассказ о ситуации |
+
+Варианты и ответы лежат в учебном файле [states.json](states.json). Измените в нём значение `next`, обновите страницу и снова выберите вариант: появится новый текст.
+
+## Если не открывается
+
+- **Нет вариантов, есть сообщение об ошибке.** Файл `index.html` открыли двойным щелчком. Запустите страницу командой выше.
+- **Порт 8000 занят.** Замените `8000` на `8080` в команде и в адресе.
+
+## Что внутри
+
+| Файл | Содержание |
+|---|---|
+| [index.html](index.html) | Страница, стили и логика выбора |
+| [states.json](states.json) | Учебные варианты состояния и ответы |
+| [images/](images/) | Рисунки для трёх состояний |

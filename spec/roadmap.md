@@ -4,9 +4,9 @@
 
 | Stage | Objective | Deployment |
 |---|---|---|
-| MVP | Validate the complete personal reflection and recommendation journey | Local application on the founder's computer, self-hosted inference, one local account |
-| Growing MVP | Validate the product with multiple users and expand its knowledge and personalization capabilities | Provider-hosted infrastructure with self-hosted inference and authenticated accounts |
-| Mature Product | Expand expert knowledge, personal intelligence and adaptive experiences | Independently scalable application, storage and inference infrastructure |
+| MVP | Validate the complete personal reflection and recommendation journey | Local application, external model provider API, one local account |
+| Growing MVP | Validate the product with multiple users and expand its knowledge and personalization capabilities | Provider-hosted application, external model provider API and authenticated accounts |
+| Mature Product | Expand expert knowledge, personal intelligence and adaptive experiences | Independently scalable application and storage; inference hosting reviewed against cost and privacy |
 
 ## Capability roadmap
 
@@ -18,8 +18,8 @@ A checkmark indicates planned availability by that stage, not completed implemen
 | Responsive web interface | ✓ | ✓ | ✓ |
 | Russian-language interface | ✓ | ✓ | ✓ |
 | English-language interface | — | ✓ | ✓ |
-| Self-hosted LLM inference | ✓ | ✓ | ✓ |
-| Self-hosted speech recognition | ✓ | ✓ | ✓ |
+| LLM through a provider API | ✓ | ✓ | ✓ |
+| Speech recognition through a provider API | ✓ | ✓ | ✓ |
 | Hybrid personal knowledge base | ✓ | ✓ | ✓ |
 | Automatic knowledge accumulation | ✓ | ✓ | ✓ |
 | Temporal knowledge history | ✓ | ✓ | ✓ |
@@ -47,10 +47,10 @@ A checkmark indicates planned availability by that stage, not completed implemen
 
 - One persistent local demonstration account; all personal records are associated with a user identifier to prepare for future multi-user support.
 - No registration, login, password recovery or multi-user functionality. The unauthenticated application is accessible only locally.
-- Application, database and inference run on the founder's computer. No external AI APIs process personal information.
+- The application and database run locally. Models are called through a provider API, with synthetic data only until provider terms and consent are settled.
 - Russian is the initial user-facing language; the architecture accommodates English-language sources and future bilingual interaction.
 - Five predefined pages, application-driven navigation, manually implemented exercises and visualizations, and deterministic context retrieval.
 - Preserve structured personal knowledge, source text and its evolution across visits. Delete audio after successful transcription.
 - Automated research, expert portals, retrospective analytics and dynamic interface generation remain outside the initial implementation.
 
-See [Architecture](architecture.md) and [Proposed Technology Stack](stack.md).
+Build order within the MVP is in the [plan](plan.md). See [Architecture](architecture.md) and [Proposed Technology Stack](stack.md).

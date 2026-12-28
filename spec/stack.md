@@ -24,22 +24,21 @@
 | Structured output validation | Pydantic, JSON Schema |
 | Primary database | PostgreSQL |
 | Database access and migrations | SQLAlchemy, Alembic |
-| Semantic retrieval | pgvector, if needed |
+| Semantic retrieval | pgvector |
 | Deployment | Docker Compose (initial candidate) |
 
-## Local AI inference
+## AI inference
 
-All AI inference must be self-hosted. External AI APIs are out of scope for personal data processing.
+Models are called through a provider API with a key held on the server. Self-hosting is outside the MVP.
 
 | Capability | Candidates | Scope |
 |---|---|---|
-| LLM inference runtime | Ollama, llama.cpp, vLLM | MVP |
-| Speech recognition | Whisper, faster-whisper, whisper.cpp | MVP |
-| Embedding models | Sentence Transformers | MVP or later |
-| Inference service API | Python, FastAPI | MVP |
+| Language model | Provider API, structured JSON output | MVP |
+| Speech recognition | Provider API | MVP |
+| Embedding models | Provider API | MVP, after the text scenario works |
 | Image processing / vision models | To be determined | Future |
 
-Exact models, runtimes and hardware requirements remain open. Selection will depend on language support, structured output quality, available hardware and latency.
+The provider and models remain open. Selection depends on Russian language quality, valid structured output, latency, price and data-processing terms.
 
 ## Knowledge management
 
