@@ -31,4 +31,4 @@ The application backend owns the session; the responsive client owns rendering, 
 
 Every screen works from 320 px phones to large monitors, in portrait and landscape. Text and spacing scale with the window. Nothing is cut off or scrolls sideways, and choices stack in one column on narrow screens. Text contrast is at least 4.5:1, every action works from the keyboard, and animation stops when the system asks for reduced motion.
 
-Before accepting a screen, check it at 320×568, 375×812, 844×390, 768×1024, 1366×768 and 1920×1080. The [first screen](../../../product/prototype/README.md) is the reference.
+Before accepting a screen, check it at 320×568, 375×812, 844×390, 768×1024, 1366×768 and 1920×1080. The [first screen](../../prototype/README.md) is the reference.

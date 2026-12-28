@@ -17,18 +17,18 @@
 
 ## Explore EOS
 
-Start with the [one-page vision](product/strategy/vision.md) or [open the MVP walkthrough](product/docs/README.md). The first screen [runs locally](product/prototype/README.md). The slides show the rest of the planned experience.
+Start with the [one-page vision](product/strategy/vision.md) or [open the MVP walkthrough](docs/README.md). The first screen [runs locally](application/prototype/README.md). The slides show the rest of the planned experience.
 
 ```text
 eos/
 ├── product/           what we build and why
 │   ├── strategy/      vision, strategy, jobs to be done, alternatives, Lean Canvas
 │   ├── research/      interviews, segmentation, competitors
-│   ├── design/        interaction research, visual references
-│   ├── prototype/     first screen, runs locally
-│   └── docs/          presentations, lectures, research instruments
-└── application/       how we build it
-    └── spec/          architecture, contracts, plan, components
+│   └── design/        interaction research, visual references
+├── application/       how we build it
+│   ├── spec/          architecture, contracts, plan, components
+│   └── prototype/     first screen, runs locally
+└── docs/              presentations, lectures, research instruments
 ```
 
 | Area | What to open |
@@ -37,8 +37,8 @@ eos/
 | [Strategy](product/strategy/) | Vision, positioning, metrics, Lean Canvas and jobs to be done |
 | [Research](product/research/README.md) | Three interview cases, segmentation and competitor analysis |
 | [Design](product/design/README.md) | Interaction research, visual references and accessibility |
-| [Prototype](product/prototype/README.md) | First screen, launch command and expected result |
-| [Documents](product/docs/README.md) | Presentations, pitch, illustrations and research instruments |
+| [Prototype](application/prototype/README.md) | First screen, launch command and expected result |
+| [Documents](docs/README.md) | Presentations, pitch, illustrations and research instruments |
 | [Specification](application/spec/README.md) | Architecture, plan, decisions and component contracts |
 
 ## Vision
@@ -191,7 +191,7 @@ See the [detailed capability roadmap](application/spec/roadmap.md).
 
 ## Project status
 
-EOS is in the planning stage. The repository contains a [runnable first screen](product/prototype/README.md) without a model or saved data. The initial experience will be in Russian; the technical documentation is in English.
+EOS is in the planning stage. The repository contains a [runnable first screen](application/prototype/README.md) without a model or saved data. The initial experience will be in Russian; the technical documentation is in English.
 
 EOS is a reflection and personal organization tool, not a substitute for professional mental health care.
 
